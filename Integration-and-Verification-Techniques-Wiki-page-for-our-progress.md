@@ -1,4 +1,4 @@
-* # CI and static verification
+*# CI and static verification
 ## 1. CI set up (Travis)
 
 Travis is integrated to the project to check the software on every change in the repository. Travis setting up a linux based docker on every commit, and also installs all of our dependencies and build the software. In addition it can also run our tests. We integrated sonarQube, python tests, and karma into it, so we also can run static code analysis, and unit tests. It is very useful, because you see, if you commited something that breaks any of the testcases, or containes a possible bug, or even vulnerability.
