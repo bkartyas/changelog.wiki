@@ -1,4 +1,4 @@
-Welcome to the changelog wiki!
+# Welcome to Integration and Verification Techniques Wiki page for our progress!
 
 * # CI and static verification
     ## [1. CI set up (Travis)](https://github.com/bkartyas/changelog/wiki/CI-set-up-(Travis))
