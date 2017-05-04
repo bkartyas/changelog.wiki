@@ -7,6 +7,6 @@
 
 * # Testing
     ## [1. Unit Testing](https://github.com/bkartyas/changelog/wiki/Unit-testing)
-    ## [2. UI Testing (Selenium)](https://github.com/bkartyas/changelog/wiki/UI-Test-(Selenium))
+    ## [2. GUI Testing (Selenium)](https://github.com/bkartyas/changelog/wiki/GUI-Test-(Selenium))
 
 
