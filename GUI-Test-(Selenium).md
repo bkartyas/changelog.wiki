@@ -1,0 +1,1 @@
+We chose Selenium to test the GUI.
