@@ -6,6 +6,15 @@ Changelog uses a simple REST API to receive events. I used the HttpRequester plu
 
 ![send event to server using rest api](https://cloud.githubusercontent.com/assets/13985353/25730390/9c4e5762-313c-11e7-9465-dff0324fb854.png)
 
+Thanks to these requests now we have two events listed on the web interface:
+
+![changelog interface](https://cloud.githubusercontent.com/assets/13985353/25730669/1a7ed970-313f-11e7-80cb-61ea0023c7cd.PNG)
+
+If I decide to see events only with Criticality=4, I can check the corresponding box and the list is almost immediately filtered:
+
+![changelog interface, filtered list](https://cloud.githubusercontent.com/assets/13985353/25730718/900071ae-313f-11e7-89a2-fdb06ccc2f26.PNG)
+
+This testing approach isn't very effective.
 
 ## Selenium ##
 
