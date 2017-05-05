@@ -26,4 +26,4 @@ Manual tests are tiresome, and we wanted to integrate the tests to Travis. Selen
 
 ### Setup ###
 
-Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework. Both Selenium WebDriver and chromedriver are available as npm package.
+Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework. Both Selenium WebDriver and chromedriver are available as npm packages.
