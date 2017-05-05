@@ -13,8 +13,8 @@ Changelog uses a simple REST API to receive events. I used the HttpRequester plu
 Selenium is a browser automation tool, more precisely, Selenium Webdriver is. It is actually a collection of language-specific bindings (supports JavaScript, Java, C#, Ruby, Python, ...) that can drive a browser if a driver implementation is present. WebDriver is the interface against which tests are written, it accepts the commands, and sends them to the browser-specific implementation (e.g. chromedriver, geckodrive). The implementation usually launches and connects to a real browser.
 
 ### Why we chose Selenium ###
-It supports many languages and platforms and (supposedly) integrates well, thanks to its popularity. We wanted to run the browser tests not just locally but also on Travis.
+Manual tests are tiresome, and we wanted to integrate the tests to Travis. Selenium supports many languages and platforms and (supposedly) integrates well, thanks to its popularity. 
 
 ### Setup ###
 
-Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework.
+Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework. Both Selenium WebDriver and chromedriver are available as npm package.
