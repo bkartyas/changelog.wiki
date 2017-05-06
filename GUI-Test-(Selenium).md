@@ -35,6 +35,11 @@ Webdriver's interface asynchronous, so most of its methods (click, findElement, 
 These 2 simple tests were meant to show that we can successfully build a Chrome webdriver and navigate first to google.com, and then to the already running changelog service's website.
 
 ### Testing dashboard view ###
+
+#### Prerequisites
+To send HTTP requests, I needed the ajax-request npm package.
+
+#### Test case
 The dashboard view is periodically refreshed, so new events should appear in the table eventually. To test this, I sent a HTTP request containing the new event to the API, waited for a few seconds, then inspected the HTML DOM hoping to find the row that contains the event previously sent. To ensure some kind of uniqueness, I appended the unix timestamp at the end of the description. The comparison was made against that.
 
 I used the Webdriver's findElement method and an XPATH string to locate the cell I wanted to see. The problem was that the locator mechanism inside findElement works in a way that it must return an element or else it throws an error. However, jasmine has no way of knowing about asynchronously thrown errors (see [issue](https://github.com/jasmine/jasmine/issues/529) about this problem), so it turned out to be impossible to implement this test correctly, at least 
