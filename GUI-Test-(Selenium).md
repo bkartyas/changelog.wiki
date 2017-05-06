@@ -16,7 +16,7 @@ If I decide to see events only with Criticality=4, I can check the corresponding
 
 This testing approach isn't very effective.
 
-## Selenium ##
+## Testing with Selenium ##
 
 ### What is Selenium ###
 Selenium is a browser automation tool, more precisely, Selenium Webdriver is. It is actually a collection of language-specific bindings (supports JavaScript, Java, C#, Ruby, Python, ...) that can drive a browser if a driver implementation is present. WebDriver is the interface against which tests are written, it accepts the commands, and sends them to the browser-specific implementation (e.g. chromedriver, geckodrive). The implementation usually launches and connects to a real browser.
@@ -40,5 +40,5 @@ The dashboard view is periodically refreshed, so new events should appear in the
 I used the Webdriver's findElement method and an XPATH string to locate the cell I wanted to see. The problem was that the locator mechanism inside findElement works in a way that it must return an element or else it throws an error. However, jasmine has no way of knowing about asynchronously thrown errors (see [issue](https://github.com/jasmine/jasmine/issues/529) about this problem), so it turned out to be impossible to implement this test correctly, at least 
 in jasmine.
 
-### Integration to Travis ###
+## Integration with Travis ##
 Since there is no display for a browser to launch in on a CI server, we either need to run a headless browser (like phantomjs) instead of Chrome or launch an in-memory display server like Xvfb (see moreon this [here](http://elementalselenium.com/tips/38-headless)). We chose the latter.
