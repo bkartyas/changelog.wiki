@@ -41,4 +41,4 @@ I used the Webdriver's findElement method and an XPATH string to locate the cell
 in jasmine.
 
 ## Integration with Travis ##
-Since there is no display for a browser to launch in on a CI server, we either need to run a headless browser (like phantomjs) instead of Chrome or launch an in-memory display server like Xvfb (see moreon this [here](http://elementalselenium.com/tips/38-headless)). We chose the latter.
+Since there is no display for a browser to launch in on a CI server, we either need to run a headless browser (like phantomjs) instead of Chrome or launch an in-memory display server like Xvfb (see more on this [here](http://elementalselenium.com/tips/38-headless)). We chose the latter.
