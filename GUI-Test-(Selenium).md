@@ -26,4 +26,15 @@ Manual tests are tiresome, and we wanted to integrate the tests to Travis. Selen
 
 ### Setup ###
 
-Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework. Both Selenium WebDriver and chromedriver are available as npm packages.
+Writing the tests in JavaScript seemed like the most obvious choice as we already made use of npm and jasmine as a testing framework. Both Selenium Webdriver and chromedriver are available as npm packages.
+
+### Asynchronicity ###
+Webdriver's interface asynchronous, so most of its methods (click, findElement, get, etc.) return 'Thenable' javascript promises. As I wasn't very well-versed in javascript (let alone asynchronous javascript) this was a source of confusion many times.
+ 
+### Testing navigation ###
+These 2 simple tests were meant to show that we can successfully build a Chrome webdriver and navigate first to google.com, and then to the already running changelog service's website.
+
+### Testing dashboard view ###
+The dashboard view is periodically refreshed, so new events should appear in the table eventually. To test this, I sent a HTTP request containing the new event to the API, waited for a few seconds, then inspected the HTML DOM hoping to find the row that contains the event previously sent. To ensure some kind of uniqueness, I appended the unix timestamp at the end of the description. The comparison was made against that.
+
+I used the Webdriver's findElement method and an XPATH string to locate the cell I wanted to see. The problem was that the locator mechanism inside findElement works in a way that it must return an element or else it throws an error. However, jasmine has no way of knowing about asynchronously thrown errors (see [issue](https://github.com/jasmine/jasmine/issues/529) about this problem), so it turned out to be impossible to implement this test correctly, at least in jasmine.
